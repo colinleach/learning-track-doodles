@@ -78,12 +78,14 @@ style functions fill:#0f0
 nothingness --errors--> errors["factory-sensors "]
 style errors fill:#0f0
 
-unattached(("docs")) --classes--> classes["N/A"]
+unattached(("docs")) --classes--> classes["TODO"]
+style classes stroke:#00f
 
 unattached --matrices-arrays--> matrices-arrays["N/A"]
 style matrices-arrays fill:#0f0
 
-unattached --complex-numbers--> complex-numbers["N/A"]
+functions --complex-numbers--> complex-numbers["crow-cab"]
+style complex-numbers fill:#0f0
 
 ```
 
